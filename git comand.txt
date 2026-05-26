@@ -1,0 +1,47 @@
+git init -b main								Create git local with main branch
+git status										Check current git status if add file to staging or commited.
+git remote add origin "link from git"			link with remote repository
+git push -u origin main							push to remote repository and link with remote tracking branch orgin/main
+git add fileName								add file to staging area
+git add .										add all files to staging area
+git rm --cached fileName						remove file from staging area
+git commit -m "commit message"					commit staging area to local repository
+git commit -a -m "commit message"				add all files to staging area and commit staging area to local repository
+git diff										check different between current working area and staging area
+git diff --staged								check different between staging area and local repository
+git push origin main(branch name)				Send all commit to remote repository
+git remote -v									To check remote repository link for fetch and push
+
+**Tag**
+git tag											To check all tag
+git tag -a v1.0.0 -m "first release"			Create annotated tag with message
+git show v1.0.0									To check which commit is tag v1.0.0 tag
+git push origin v1.0.0							Push tag to remote repository
+
+**Branch**
+git switch -c branchname						Create new branch and change to created branch
+git branch -m branchNewName						Rename the branch name
+git switch branchname							Switch to another branch
+git branch										To check local branch
+git branch -r									To check remote tracking branch
+git branch -a 									To check all branch including local and remote tracking branch
+git branch -vv									To check branch which is linked with remote tracking branch
+git branch --all								To check local branch and remote branch
+git branch -d branchnametodelete				Delete branch from local repo
+git branch --set-upstream-to=origin/branch		Link local repository to remote tracking branch
+git push -d origin branchname					Delete branch from remote repository
+
+
+***Delete commit**
+git reset --soft HEAD~n or <sha1-commit-id>		Delete from local repository but changed existed in staging area and working area
+git reset --mixed HEAD~n or <sha1-commit-id>	Delete from local repository and staging area but last chaged existed in working area
+git reset --hard HEAD~n or <sha1-commit-id>		Delete from local repository and staging area and working area
+git push origin HEAD --force					Delete commit from remote repository
+
+
+
+Merge
+Merge Conflict
+Time Travel
+Rebase
+Fork
